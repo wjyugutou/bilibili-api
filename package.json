@@ -3,7 +3,7 @@
   "version": "0.0.1",
   "repository": "https://github.com/SocialSisterYi/bilibili-API-collect.git",
   "author": "SocialSisterYi <1440239038@qq.com>",
-  "license": "CC-BY-NC-4.0",
+  "license": "SEE LICENSE IN LICENSE",
   "scripts": {
     "dev": "vuepress dev",
     "build": "NODE_OPTIONS='--max-old-space-size=8192' vuepress build"
